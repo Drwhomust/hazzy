@@ -1,41 +1,48 @@
 > [!CAUTION]
-> **THIS IS THE LEGACY VERSION OF HAZZY!! SWITCH TO** `main` **BRANCH TO GET THE NEW UPDATES!!!**
+> The game has stopped development. The game will remain open for people to check out the source code. You can see why the game stopped [here](https://bsky.app/profile/drwhomust.xyz/post/3n46yfd3htc27)
+> The game is unfinished and the game leaves off on a ciff hanger. The lore is based off a old fan fic i wrote so if you would like to see the rest of the lore check out the fic here
 
 # Welcome to hazzy
 
 Welcome to the hazzy project. This is game made by Drwhomust.
 A Kaiju Paradise X Undertale fan game!
 
-# Helping out
-Helping is nice so feel free to start a pull request.
+## How to run the game
 
-Just note theses things:
+This is how to run the game
 
-- Don't add content unless you were given permission to
-- Please explain your code
-- and don't make useless edits
+### Windows
 
-These rules help keep the game's code clean and safe
+- Download from the [release page](https://github.com/Drwhomust/hazzy/releases) the windows version
+- Extract the zip file
+- Run `hazzy.exe`
+- Have fun
 
-# rules for making issues
+### Linux
 
-Please follow these rules:
+- Download from the [release page](https://github.com/Drwhomust/hazzy/releases) the linux version
+- Extract the tar.xz file by running `tar -xf Hazzy\ Linux.tar.xz`
+- Turn NW into a executable file. `chmod +x nw`
+- Run the game. `./nw`
+- have fun
 
-- Don't make feature requests
-- don't repost bugs that have been reported already
-- this is not a bug form for Changed or KP
+### MacOS
 
-# Docs
+- Download from the [release page](https://github.com/Drwhomust/hazzy/releases) the MacOS version
+- Extract the zip
+- Run the game.
+- Have fun
 
-All Docs for modding and the wiki for lore stuff is in this gitbook:
+> [!CAUTION]
+> The game is ment to play on older intel macs. there is no support for ARM base macs so run at your own risk!!!
 
-https://drwhomust.gitbook.io/hazzy-wiki/
+> If a pop up shows up a unverfied developer warning [here](https://youtu.be/wpJnigMKFmQ) is how to by pass it.
 
 # credits
 
 The game and the maintaner of right now is Drwhomust
 
-some of the sprites were made by UnfunnyMii (check out his epic Minecraft server [here](https://discord.gg/GRTwEbgn2G))
+some of the sprites were made by UnfunnyMii
 
 ### Play testers
 
